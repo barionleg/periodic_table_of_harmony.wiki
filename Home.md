@@ -18,6 +18,4 @@ https://barionleg.github.io/periodic_table_of_harmony/#
 
 თქვეჼი ბოჼა ჼორჩი 
 
-ლი
-
-Q_Д'бочкА
+ლი_©тЕРЕО_Q_Д'бочкА
