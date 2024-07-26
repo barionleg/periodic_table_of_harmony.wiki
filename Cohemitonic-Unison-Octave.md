@@ -5,6 +5,9 @@ https://barionleg.github.io/periodic_table_of_harmony/#
 ![image](https://github.com/user-attachments/assets/4ca034ab-c722-41af-8f47-3fc2c35e2d71)
 ![image](https://github.com/user-attachments/assets/50fcf254-b4d9-45a9-ad53-5fc14484939d)
 
+🔎 ZOOMEd
+
+![image](https://github.com/user-attachments/assets/2af9e410-14cf-4dec-9bae-dac0bcd03ada)
 
 1
 2
