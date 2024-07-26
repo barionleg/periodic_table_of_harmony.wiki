@@ -10,3 +10,14 @@ https://barionleg.github.io/periodic_table_of_harmony/#
 КогемиКЛюнიче©ский
 
 ![image](https://github.com/user-attachments/assets/6f9c13bb-8e26-438d-be74-d79232bc28d6)
+
+მნიშვნელოვანია მომენტის მოძებნის შემდეგ გამოვიყენოდ გადაჩოჩება, რათა ვიხილოდ სრულიად თბილი_სი TbIiCSÅ₽ 
+
+
+![image](https://github.com/user-attachments/assets/efca3c50-a1ac-4a28-87e5-66b85a8e1f33)
+
+თქვეჼი ბოჼა ჼორჩი 
+
+ლი
+
+Q_Д'бочкА
