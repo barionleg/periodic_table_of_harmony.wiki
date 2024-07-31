@@ -13,6 +13,8 @@ https://barionleg.github.io/periodic_table_of_harmony/#
 
 მნიშვნელოვანია მომენტის მოძებნის შემდეგ გამოვიყენოდ გადაჩოჩება, რათა ვიხილოდ სრულიად თბილი_სი TbIiCSÅ₽ 
 
+Men'de ЛЁВი 🍃 EXTENTED PERIOdIC 🖼🍫 TABLE OF 325 && BEYONd тО ЧØŒ
+
 
 ![image](https://github.com/user-attachments/assets/efca3c50-a1ac-4a28-87e5-66b85a8e1f33)
 
