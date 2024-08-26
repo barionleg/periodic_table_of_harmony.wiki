@@ -5,3 +5,5 @@
 # [📃 👂 СЛУШАТЬ 🔊](https://audio.com/ickaperiodiceskaya-tablica-garmonii)
 
 https://audio.com/icka/periodiceskaya-tablica-garmonii
+
+![image](https://github.com/user-attachments/assets/bd92e586-b447-4ab0-b751-ef2342d5b7ff)
