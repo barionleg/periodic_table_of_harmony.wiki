@@ -2,8 +2,9 @@ https://github.com/barionleg/giten_site/wiki/art
 
 # 🏧 *ATM, ARm & ART && ARTZ*
 
-## [even: возникающее *l'ARm* 🔫
-](https://github.com/barionleg/giten_site/wiki/art)
+## even: возникающее *l'ARm* 🔫
+
+https://github.com/barionleg/giten_site/wiki/art
 
 https://www.gutenberg.org/cache/epub/74318/pg74318-images.html
 
