@@ -37,3 +37,7 @@ https://barionleg.github.io/solar-decathlon/
 
 
 [ჼёлк ÅÄ© Васичкин ](https://barionleg.github.io/floorspace.js/)
+
+Sd data [score for suburstchart, mm]:  https://barionleg.github.io/solar-decathlon/international-europe.html 
+
+![image](https://github.com/user-attachments/assets/58628eb1-0f03-4b5c-999b-0d7973da9fd4)
