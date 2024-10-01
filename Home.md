@@ -3,7 +3,7 @@
 
 ![image](https://github.com/user-attachments/assets/804e2b2b-f91b-4e33-9bb5-d14f16425bf5)
 
-https://raw.githubusercontent.com/barionleg/periodic_table_of_harmony/refs/heads/main/pth_apth.gif
+![pth_apth.gif](https://raw.githubusercontent.com/barionleg/periodic_table_of_harmony/refs/heads/main/pth_apth.gif)
 
 https://barionleg.github.io/periodic_table_of_harmony/#
 
