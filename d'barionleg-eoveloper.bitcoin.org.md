@@ -8,4 +8,4 @@ https://developer.bitcoin.org/
 
 [pÄmbofirstdBlood by SilΛიbistro Пп M©'ЯRuSTALLიჼ'](https://developer.bitcoin.org/)
 
-ძвеЛоПDBÆ₽
+ძвеЛიПDBÆ₽
