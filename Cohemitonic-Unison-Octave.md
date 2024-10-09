@@ -1,4 +1,4 @@
-https://github.com/barionleg/periodic_table_of_harmony/wiki/Cohemitonic Unison Octave
+https://github.com/barionleg/periodic_table_of_harmony/wiki/Cohemitonic-Unison-Octave
 
 https://barionleg.github.io/periodic_table_of_harmony/#
 
