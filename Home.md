@@ -29,6 +29,8 @@ Men'de ЛЁВი 🍃 EXTENTED PERIOdIC 🖼🍫 TABLE OF 325 && BEYONd тО Ч�
 
 https://audio.com/icka/audio/periodiceskaya-tablica-garmonii
 
+https://barionleg.github.io/periodic_table_of_harmony/datauu.svg
+
 თქვეჼი ბოჼა ჼორჩი 
 
 ლი_©тЕРЕО_Q_Д'бочкА
