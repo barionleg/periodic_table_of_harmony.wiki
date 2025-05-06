@@ -6,7 +6,12 @@
 ![pth_apth.gif](https://raw.githubusercontent.com/barionleg/periodic_table_of_harmony/refs/heads/main/pth_apth.gif)<img src="https://raw.githubusercontent.com/aibolem/WebWorldWind/refs/heads/master/examples/data/blageos.png" height="200"/>
 
 
-https://barionleg.github.io/periodic_table_of_harmony/#
+https://barionleg.github.io/periodic_table_of_harmony/zoomindex4.html
+
+![image](https://github.com/user-attachments/assets/23b1c62a-f7c1-4a84-a7fc-faae6ede24c6)
+
+
+https://barionleg.github.io/periodic_table_of_harmony/
 
 выбранно:
 
