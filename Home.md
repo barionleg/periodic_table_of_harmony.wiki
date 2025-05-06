@@ -31,6 +31,10 @@ https://audio.com/icka/audio/periodiceskaya-tablica-garmonii
 
 https://barionleg.github.io/periodic_table_of_harmony/datauu.svg
 
+https://www.data-to-viz.com/graph/network.html
+
+https://www.data-to-viz.com/story/AdjacencyMatrix.html
+
 თქვეჼი ბოჼა ჼორჩი 
 
 ლი_©тЕРЕО_Q_Д'бочкА
