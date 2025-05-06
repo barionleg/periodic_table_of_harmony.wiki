@@ -3,7 +3,7 @@
 
 <!--![image](https://github.com/user-attachments/assets/804e2b2b-f91b-4e33-9bb5-d14f16425bf5)-->
 
-![pth_apth.gif](https://raw.githubusercontent.com/barionleg/periodic_table_of_harmony/refs/heads/main/pth_apth.gif)<img src="https://raw.githubusercontent.com/aibolem/WebWorldWind/refs/heads/master/examples/data/blageos.png" height="100"/>
+![pth_apth.gif](https://raw.githubusercontent.com/barionleg/periodic_table_of_harmony/refs/heads/main/pth_apth.gif)<img src="https://raw.githubusercontent.com/aibolem/WebWorldWind/refs/heads/master/examples/data/blageos.png" height="200"/>
 
 
 https://barionleg.github.io/periodic_table_of_harmony/#
