@@ -6,10 +6,13 @@
 ![pth_apth.gif](https://raw.githubusercontent.com/barionleg/periodic_table_of_harmony/refs/heads/main/pth_apth.gif)<img src="https://raw.githubusercontent.com/aibolem/WebWorldWind/refs/heads/master/examples/data/blageos.png" height="200"/>
 
 [![image](https://github.com/user-attachments/assets/269b31b0-dfb2-4a21-873e-41b8440094b4)
-](https://portal.dnb.de/opac/showFullRecord)
+](https://portal.dnb.de/opac.htm?method=simpleSearch&cqlMode=true&query=nid%3D4121292-7)
 
-https://portal.dnb.de/opac/showFullRecord
+DEutsche NÅT_I/O_ჼÅ₾ FReQueNCY
 
+ДейтСхе нОт Ы хуз* ჼоЛ
+
+*хуз = xyz grafICAR
 
 https://barionleg.github.io/periodic_table_of_harmony/zoomindex4.html
 
