@@ -8,6 +8,8 @@
 [![image](https://github.com/user-attachments/assets/269b31b0-dfb2-4a21-873e-41b8440094b4)
 ](https://portal.dnb.de/opac.htm?method=simpleSearch&cqlMode=true&query=nid%3D4121292-7)
 
+<img src="https://github.com/barionleg/periodic_table_of_harmony/blob/main/250px-FrequencyAnimation.gif" height="150px">
+
 frequency reference: https://ko.wikipedia.org/wiki/진동수
 
 DEutsche NÅT_I/O_ჼÅ₾ [FReQueNCY](https://portal.dnb.de/opac.htm?method=simpleSearch&cqlMode=true&query=nid%3D4121292-7)
@@ -16,7 +18,6 @@ DEutsche NÅT_I/O_ჼÅ₾ [FReQueNCY](https://portal.dnb.de/opac.htm?method=sim
 
 *хуз = xyz grafICAR
 
-<img src="https://github.com/barionleg/periodic_table_of_harmony/blob/main/250px-FrequencyAnimation.gif" height="150px">
 
 https://barionleg.github.io/periodic_table_of_harmony/zoomindex4.html
 
