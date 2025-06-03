@@ -16,6 +16,8 @@ DEutsche NÅT_I/O_ჼÅ₾ [FReQueNCY](https://portal.dnb.de/opac.htm?method=sim
 
 *хуз = xyz grafICAR
 
+<img src="https://github.com/barionleg/periodic_table_of_harmony/blob/main/250px-FrequencyAnimation.gif" height="50px">
+
 https://barionleg.github.io/periodic_table_of_harmony/zoomindex4.html
 
 ![image](https://github.com/user-attachments/assets/23b1c62a-f7c1-4a84-a7fc-faae6ede24c6)
