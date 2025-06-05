@@ -10,6 +10,10 @@
 
 <img src="https://github.com/barionleg/periodic_table_of_harmony/blob/main/250px-FrequencyAnimation.gif" height="150px">
 
+https://ru.wikipedia.org/wiki/Гауссов_пучок
+
+π Ω
+
 [frequency](https://dn790001.ca.archive.org/0/items/B-001-026-842-ALL/B-001-026-842.pdf) reference: https://ko.wikipedia.org/wiki/진동수
 
 DEutsche NÅT_I/O_ჼÅ₾ [FReQueNCY](https://portal.dnb.de/opac.htm?method=simpleSearch&cqlMode=true&query=nid%3D4121292-7)
