@@ -18,6 +18,12 @@ DEutsche NÅT_I/O_ჼÅ₾ [FReQueNCY](https://portal.dnb.de/opac.htm?method=sim
 
 *хуз = xyz grafICAR
 
+Характеристическое сопротивление = [特性インピーダンス](https://ja.wikipedia.org/wiki/)
+
+![image](https://github.com/user-attachments/assets/6d523758-5af1-4687-8d3f-7881ef8b0625)
+
+угловая частота переменного тока.
+
 
 https://barionleg.github.io/periodic_table_of_harmony/zoomindex4.html
 
