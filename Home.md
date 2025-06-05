@@ -10,6 +10,8 @@
 
 <img src="https://github.com/barionleg/periodic_table_of_harmony/blob/main/250px-FrequencyAnimation.gif" height="150px">
 
+En Gausstråle är en elektromagnetisk stråle som har en spridning liknande Gaussfunktionen. Som modell används strålen för att approximera hur en laser beter sig (den sprider sig och detta i sin tur beror på våglängd, fasförsvagning, vågimpedans (för rymd 120π Ω), avstånd och annat).
+
 https://ru.wikipedia.org/wiki/Гауссов_пучок
 
 π Ω
