@@ -68,6 +68,16 @@ https://www.data-to-viz.com/graph/network.html
 
 https://www.data-to-viz.com/story/AdjacencyMatrix.html
 
+
+https://en.wikipedia.org/wiki/Chromatic_scale
+
+
+<img width="250" height="187" alt="image" src="https://github.com/user-attachments/assets/0cf595d8-794e-4fce-bdce-f7c671061a74" />
+
+Chromatic scale: every key of one octave on the piano keyboard
+
+
+
 თქვეჼი ბოჼა ჼორჩი 
 
 ლი_©тЕРЕО_Q_Д'бочкА
